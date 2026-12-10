@@ -1,0 +1,8 @@
+Machine used for the results in this folder:
+Computer : MacBook Air, Apple M4, 10 CPU cores (program is single-threaded)
+Memory   : 16 GB
+OS       : macOS 26.6.2
+Compiler : Apple clang 17.0.0 (arm64), flags -std=c++17 -O2
+Timing   : std::chrono::steady_clock, 1 warm-up pass, 7 repeats, median reported
+Memory   : peak bytes requested through operator new during one query
+Date     : 9 December 2026

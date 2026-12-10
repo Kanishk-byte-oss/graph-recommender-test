@@ -1,0 +1,4 @@
+graph,trials,ranked_hit_at_10,unranked_hit_at_10
+hub,200,0.03,0.03
+uniform,200,0.005,0
+community,200,0.28,0.08
